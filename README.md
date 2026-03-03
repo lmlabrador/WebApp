@@ -1,0 +1,1 @@
+All code for the desktop application must be stored within this directory.
